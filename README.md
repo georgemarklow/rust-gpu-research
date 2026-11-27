@@ -8,9 +8,9 @@
 - List multiple approaches
 - List competitive libraries for benchmarking
 
-## Slides
+## Potential Benchmarkings
 
-- [Slides]()
+<img width="653" height="247" alt="Screenshot 2026-11-27 at 13 54 12" src="https://github.com/user-attachments/assets/ad6d4b8a-0e99-4420-bc09-57be7ff75efe" />
 
 ## Overview
 
