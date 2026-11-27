@@ -2,8 +2,6 @@
 
 ## Objectives
 
-- Create a 2-slide summary
-- Understand QR decomposition (formulae with examples)
 - Create a design document
 - List multiple approaches
 - List competitive libraries for benchmarking
